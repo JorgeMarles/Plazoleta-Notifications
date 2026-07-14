@@ -19,8 +19,8 @@ public class NotificationHandlerImpl implements NotificationHandler {
     public void sendNotification(NotificationRequestDto requestDto) {
         Notification notification = null;
 
-        if (NotificationType.ORDER_READY.equals(requestDto.getNotificationType())) {
-            notification = new OrderReadyNotification(requestDto.getPhoneNumber(), requestDto.getPin());
+        if (NotificationType.ORDER_READY.equals(requestDto.getType())) {
+            notification = new OrderReadyNotification(requestDto.getPhone(), requestDto.getPin());
         }
 
         if (notification == null) {
