@@ -1,0 +1,15 @@
+server:
+  port: 8092
+
+spring:
+  application:
+    name: plazoletanotifications
+  config:
+    import: optional:file:.env[.properties]
+
+app:
+  jwt:
+    secret: ${JWT_SECRET}
+
+appdescription: "Plazoleta Notifications App"
+appversion: "1.0.0"
