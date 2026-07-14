@@ -23,7 +23,7 @@ public class NotificationController {
     private final NotificationHandler notificationHandler;
 
     @Operation(summary = "Enviar notificación")
-    @PostMapping("/send")
+    @PostMapping
     @PreAuthorize("hasAuthority('EMPLEADO')")
     public ResponseEntity<Void> sendNotification(@Valid @RequestBody NotificationRequestDto notificationRequestDto) {
         notificationHandler.sendNotification(notificationRequestDto);
